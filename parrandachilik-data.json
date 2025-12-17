@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Banners",
+    "is_active": true,
+    "route": "http://localhost:3002/api/v1/banners",
+    "items": [
+      "http://localhost:3002/api/v1/poultry/Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-04-15 Ð² 23__f1596a74-d65e-4647-8d5f-f2988d365609.png",
+      "http://localhost:3002/api/v1/poultry/Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-04-15 Ð² 23__44fe0a6c-7df7-40d5-96d0-b1232fa5aa9f.png",
+      "http://localhost:3002/api/v1/poultry/Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-04-15 Ð² 23__dd39f66b-6473-4981-83d9-150f741c0610.png"
+    ],
+    "number": 3
+  },
+  {
+    "id": 2,
+    "name": "Categories",
+    "is_active": true,
+    "route": "http://localhost:3002/api/v1/categories",
+    "items": [
+      "http://localhost:3002/api/v1/poultry/Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-04-15 Ð² 23__7ecc893b-0ed0-448b-812a-4549087f13db.png",
+      "http://localhost:3002/api/v1/poultry/Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-04-15 Ð² 23__8dce98a4-3174-44a0-83e7-8e9d40ee6401.png",
+      "http://localhost:3002/api/v1/poultry/Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-04-15 Ð² 23__01e9208f-e198-4725-9de9-86578a0c7686.png"
+    ],
+    "number": 3
+  },
+  {
+    "id": 3,
+    "name": "Stories",
+    "is_active": true,
+    "route": "http://localhost:3002/api/v1/stories",
+    "items": [
+      "http://localhost:3002/api/v1/poultry/Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-04-15 Ð² 23__27ea5fd0-e9e3-496c-910d-5a4f20523914.png",
+      "http://localhost:3002/api/v1/poultry/Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-04-15 Ð² 23__83dd94be-9e33-4c1e-9cee-0e486660333c.png"
+    ],
+    "number": 2
+  }
+]
